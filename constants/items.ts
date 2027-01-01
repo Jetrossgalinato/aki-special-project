@@ -1,9 +1,10 @@
 export const items = [
   {
-    image: "/assets/demo/day-portrait.webp",
-    link: "https://reactbits.dev",
-    title: "The Pier",
-    description: "Concrete and open water under a bright morning sky.",
+    image: "/images/20261103_075442.jpg",
+    link: "https://drive.google.com/file/d/1l5ZqRk8f20y8KKEKUwpCrDuvEW0op5pd/view?usp=sharing",
+    title: "Don Narciso Cafe",
+    description:
+      "the mountains on our background doesn't compare to your boundless beauty my love",
   },
   {
     image: "/assets/demo/night-landscape.webp",
