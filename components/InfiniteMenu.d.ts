@@ -4,6 +4,7 @@ export interface InfiniteMenuItem {
   image: string;
   link: string;
   title: string;
+  subtitle?: string;
   description: string;
 }
 

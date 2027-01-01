@@ -3,6 +3,7 @@ export const items = [
     image: "/images/20261103_075442.jpg",
     link: "https://drive.google.com/file/d/1l5ZqRk8f20y8KKEKUwpCrDuvEW0op5pd/view?usp=sharing",
     title: "Don Narciso Cafe",
+    subtitle: "Bukidnon",
     description:
       "the mountains on our background doesn't compare to your boundless beauty my love",
   },
