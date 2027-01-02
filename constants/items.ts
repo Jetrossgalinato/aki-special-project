@@ -8,10 +8,12 @@ export const items = [
       "the mountains on our background doesn't compare to your boundless beauty my love",
   },
   {
-    image: "/assets/demo/night-landscape.webp",
-    link: "https://reactbits.dev",
-    title: "Moonlit Field",
-    description: "A single pole in a field of rapeseed under the full moon.",
+    image: "/images/20260820_230227.jpg",
+    link: "https://drive.google.com/file/d/1cEhIgCK6rrCXPMUNG9He2hGGWTkbfVQW/view?usp=drive_link",
+    title: "1st Karaoke Together",
+    subtitle: "Butuan",
+    description:
+      "The first time I heard your beautiful voice, I was mesmerized by your beauty and talent my baby",
   },
   {
     image: "/assets/demo/day-landscape.webp",
