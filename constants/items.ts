@@ -10,15 +10,17 @@ export const items = [
   {
     image: "/images/20260820_230227.jpg",
     link: "https://drive.google.com/file/d/1cEhIgCK6rrCXPMUNG9He2hGGWTkbfVQW/view?usp=drive_link",
-    title: "1st Karaoke Together",
+    title: "First Karaoke Together",
     subtitle: "Butuan",
     description:
       "The first time I heard your beautiful voice, I was mesmerized by your beauty and talent my baby",
   },
   {
-    image: "/assets/demo/day-landscape.webp",
-    link: "https://reactbits.dev",
-    title: "Rapeseed",
-    description: "The same field at noon, yellow all the way to the horizon.",
+    image: "/images/1stBar.jpeg",
+    link: "https://drive.google.com/file/d/1L_9xKrdy_ieidpOAngtGTdYS8YzOUBbX/view?usp=drive_link",
+    title: "First Bar Together",
+    subtitle: "Butuan",
+    description:
+      "Our first time drinking together, and the first time that I saw you get drunk. It was fun and romantic at the same time",
   },
 ];
